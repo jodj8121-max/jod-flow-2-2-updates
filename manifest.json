@@ -1,0 +1,12 @@
+{
+  "rev": 8,
+  "channel": "jod-flow-2-2",
+  "notes": "Google Flow new layout and product filename numbering",
+  "at": "2026-12-17T02:02:35.018Z",
+  "files": {
+    "worker.js": {
+      "sha256": "7ad6d9cfd2bd57efb81ae0e6896a8501cb1d65e5ce0b1036cf133936e34f1de9",
+      "bytes": 203835
+    }
+  }
+}
